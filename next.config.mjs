@@ -1,6 +1,10 @@
+// next.config.mjs
 /** @type {import('next').NextConfig} */
 const nextConfig = {
-  /* config options here */
+  transpilePackages: ["project-uts-copy"],
+  compiler: {
+    styledComponents: true,
+  },
 };
 
 export default nextConfig;
